@@ -1,0 +1,5 @@
+/NetDesk.exe
+/bin/
+/obj/
+.vs/
+*.user
